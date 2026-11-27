@@ -1,0 +1,22 @@
+<script>
+(function () {
+  var path = window.location.pathname;
+  if (path.indexOf("/ja/") !== -1 || path.indexOf("/en/") !== -1) {
+    return;
+  }
+  var langs = navigator.languages && navigator.languages.length
+    ? navigator.languages
+    : [navigator.language || "en"];
+
+  var isJapanese = langs.some(function (lang) {
+    return String(lang).toLowerCase().startsWith("ja");
+  });
+
+  var base = path.endsWith("/") ? path : path + "/";
+  var target = isJapanese ? base + "ja/" : base + "en/";
+  window.location.replace(target);
+})();
+</script>
+<noscript>
+  <p><a href="./ja/">日本語</a> / <a href="./en/">English</a></p>
+</noscript>

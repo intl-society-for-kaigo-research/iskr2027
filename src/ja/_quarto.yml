@@ -1,0 +1,18 @@
+project:
+  type: website
+
+website:
+  title: "ISKR 2027"
+  navbar:
+    left:
+      - href: index.qmd
+        text: "ホーム"
+      - href: about.qmd
+        text: "大会概要"
+      - href: programme.qmd
+        text: "プログラム"
+
+format:
+  html:
+    theme: cosmo
+    toc: true

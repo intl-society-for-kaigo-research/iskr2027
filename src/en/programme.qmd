@@ -1,0 +1,22 @@
+---
+title: "Programme"
+---
+
+# Programme
+
+Overview of the ISKR 2027 programme. Dates, speakers, and session details will be updated as they are confirmed.
+
+## Pre and Post Events
+
+Online study or reading sessions may be held before and after the main conference.
+
+| Track | Schedule | Session | Registration |
+| :--- | :--- | :--- | :--- |
+| Pre Event | TBD | Pre-conference session (details TBD) | Coming soon |
+| Post Event | TBD | Post-conference session (details TBD) | Coming soon |
+
+## Main Conference Tracks
+
+- **Keynote & Special Sessions**: Talks on care practice, policy, and international topics
+- **Research Presentations**: Contributed presentations, participant research, and reviews
+- **Discussion & Networking**: Exchange among participants and social gathering

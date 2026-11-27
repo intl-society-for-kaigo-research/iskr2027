@@ -1,0 +1,18 @@
+---
+title: "ISKR 2027"
+---
+
+# ISKR 2027 — International Society for Kaigo Research
+
+Welcome to the official website for **ISKR 2027**, the conference of the International Society for Kaigo Research.
+
+- **Registration Fee**: Free of charge (tentative)
+- **Participation**: Registration available without joining the society; member login and abstract submission details to be announced
+- **Format**: Hybrid (on-site venue and online via Zoom, tentative)
+
+Note: This organization is not a Science Council of Japan cooperating academic research body.
+
+## Sections
+
+- [About](about.qmd): Conference overview, participation details, dates, and venue information
+- [Programme](programme.qmd): Pre/post events, keynote talks, research presentations, and session tracks
